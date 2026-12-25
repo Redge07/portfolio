@@ -7,7 +7,7 @@ const Parcours = () => {
     <div className="container-route">
       <div className="smooth" id="parcours"></div>
       <h2>
-        Me connaitre, <span>Mon parcours</span>
+        Me connaître, <span>Mon parcours</span>
       </h2>
       <div className="routes">
         <div className="route">
@@ -23,7 +23,7 @@ const Parcours = () => {
               <Activity key={activity.identity} activity={activity} />
             ))}
           <h3>
-            Projets universitaire <div className="smooth" id="projets"></div>
+            Projets universitaires <div className="smooth" id="projets"></div>
           </h3>
           {activities
             .filter((activity) =>
@@ -36,13 +36,16 @@ const Parcours = () => {
         </div>
         <div className="route">
           <h3>
-            Expèriences <div className="smooth" id="stages"></div>
+            Expériences <div className="smooth" id="stages"></div>
           </h3>
           {activities
             .filter((activity) =>
-              ["IRIT_Ex", "Vialle_Construction", "Collins_Aerospace"].includes(
-                activity.identity,
-              ),
+              [
+                "IRIT_Ex",
+                "Vialle_Construction",
+                "Collins_Aerospace",
+                "Abylsen",
+              ].includes(activity.identity),
             )
             .sort((a, b) => b.period - a.period)
             .map((activity) => (
@@ -50,7 +53,7 @@ const Parcours = () => {
             ))}
 
           <h3>
-            Petit Job <div className="smooth" id="job"></div>
+            Petits jobs <div className="smooth" id="job"></div>
           </h3>
           {activities
             .filter((activity) =>

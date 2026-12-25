@@ -18,6 +18,10 @@ header {
         width: 100%;
         gap: 30px;
 
+        @media screen and (max-width: 700px) {
+            gap: 20px;
+        }
+
         .go-top {
             display: none;
 
@@ -79,6 +83,32 @@ header {
 
             @media screen and (max-width: 700px) {
                 display: none;
+
+                &.open {
+                    display: flex;
+                    flex-direction: column;
+                    position: absolute;
+                    top: 100%;
+                    left: 5%;
+                    width: 90%;
+                    background: rgb(21, 21, 21);
+                    border-radius: 20px;
+                }
+            }
+        }
+
+        .menu {
+            display: none;
+
+            @media screen and (max-width: 700px) {
+                @include centerChild;
+                cursor: pointer;
+                font-size: 25px;
+                color: black;
+                background: white;
+                border: none;
+                padding: 10px;
+                border-radius: 50%;
             }
         }
 

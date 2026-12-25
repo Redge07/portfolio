@@ -8,10 +8,10 @@ const Realisations = () => {
     <div className="container-achievements">
       <div className="smooth" id="realisations"></div>
       <h2>
-        Réalisations dans le <span>Développement Web</span>
+        Réalisations <span>web et data</span>
       </h2>
       <p className="intro">
-        Vous trouverez toutes ces réalisations sur mon Github
+        Vous trouverez mes projets web sur mon Github
       </p>
       <Github />
 

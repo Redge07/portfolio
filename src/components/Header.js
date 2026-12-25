@@ -1,6 +1,8 @@
-import React from "react";
+import React, { useState } from "react";
 
 const Header = ({ setActiveSearch, refLogoSearch }) => {
+  // Pour ouvrir ou fermer le menu sur mobile
+  const [menuOpen, setMenuOpen] = useState(false);
   return (
     <header>
       <div className="container-header">
@@ -11,9 +13,12 @@ const Header = ({ setActiveSearch, refLogoSearch }) => {
           <ion-icon name="arrow-up-outline"></ion-icon>
         </div>
         <div className="photo-profil">
-          <img src="./images/tete2.png" alt="photo de profil" />
+          <img src="./images/photo-profil.webp" alt="photo de profil" />
         </div>
-        <ul>
+        <ul
+          className={menuOpen ? "open" : ""}
+          onClick={() => setMenuOpen(false)}
+        >
           <a href="#home">Home</a>
           <a href="#realisations">Réalisations</a>
           <a href="#Other">Technologies</a>
@@ -21,11 +26,21 @@ const Header = ({ setActiveSearch, refLogoSearch }) => {
           <a href="#projets">Projets</a>
           <a href="#parcours">Parcours</a>
           <a href="#job">Job</a>
-          <a href="#centres">Centres d'intérêts</a>
+          <a href="#centres">Centres d'intérêt</a>
         </ul>
         <div className="search" onClick={() => setActiveSearch(true)}>
           <ion-icon name="search-outline" ref={refLogoSearch}></ion-icon>
         </div>
+        <button
+          className="menu"
+          aria-label={menuOpen ? "Fermer le menu" : "Ouvrir le menu"}
+          aria-expanded={menuOpen}
+          onClick={() => setMenuOpen(!menuOpen)}
+        >
+          <ion-icon
+            name={menuOpen ? "close-outline" : "menu-outline"}
+          ></ion-icon>
+        </button>
       </div>
     </header>
   );

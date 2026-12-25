@@ -25,7 +25,7 @@ const Interets = () => {
     <div className="container-interests">
       <div className="smooth" id="centres"></div>
       <h2>
-        Centres d'<span>intérêts</span>
+        Centres d'<span>intérêt</span>
       </h2>
       <div className="container" ref={refInterests}>
         <div className="interet">

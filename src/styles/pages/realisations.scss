@@ -51,7 +51,7 @@
         grid-template-columns: 1fr;
       }
 
-      a {
+      .card {
         color: white;
         display: flex;
         flex-direction: column;
@@ -111,6 +111,48 @@
           }
         }
 
+        .schema {
+          display: flex;
+          flex-direction: column;
+          justify-content: center;
+          align-items: center;
+          gap: 30px;
+          padding: 20px;
+          background: rgb(19, 19, 19);
+
+          @media screen and (max-width: 700px) {
+            gap: 22px;
+          }
+
+          li {
+            position: relative;
+            width: 80%;
+            max-width: 280px;
+            padding: 8px 15px;
+            border: solid 1px white;
+            border-radius: 30px;
+            background: $backgroundDark;
+
+            @media screen and (max-width: 700px) {
+              font-size: 0.8rem;
+              padding: 4px 10px;
+            }
+
+            &:not(:last-child)::after {
+              content: "\2193";
+              position: absolute;
+              top: 100%;
+              left: 50%;
+              transform: translateX(-50%);
+              line-height: 30px;
+
+              @media screen and (max-width: 700px) {
+                line-height: 22px;
+              }
+            }
+          }
+        }
+
         .picture {
           width: 80%;
           aspect-ratio: 14/9;
@@ -153,7 +195,18 @@
           }
         }
 
-        p {
+        .etapes {
+          h4 {
+            margin-bottom: 5px;
+          }
+
+          p:not(:last-child) {
+            margin-bottom: 15px;
+          }
+        }
+
+        p,
+        .texte {
           color: gray;
           position: relative;
 

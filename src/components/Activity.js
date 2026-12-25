@@ -9,7 +9,7 @@ const Activity = ({ activity }) => {
     <div className="point">
       {activeScreen && (
         <div className="container-screen">
-          <img src="./images/powerbi.png" alt="" />
+          <img src="./images/powerbi.webp" alt="Rapport Power BI" />
           <ion-icon
             name="close-outline"
             onClick={() => setActiveScreen(false)}

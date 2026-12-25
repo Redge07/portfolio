@@ -6,7 +6,7 @@ const dataActivities = [
       <h4>
         Master ISM-AG{" "}
         <span>
-          (Ingénierie et science des données orientées métiers appliquées - à la
+          (Ingénierie et science des données orientées métiers - appliquées à la
           gestion de production)
         </span>
       </h4>
@@ -30,7 +30,7 @@ const dataActivities = [
       <h4>
         Licence MIASHS{" "}
         <span>
-          (Licence mathématique et informatiques aplliquées aux sciences
+          (Licence mathématiques et informatique appliquées aux sciences
           humaines et sociales)
         </span>
       </h4>
@@ -58,7 +58,7 @@ const dataActivities = [
       <ul>
         <li>Mathématiques</li>
         <li>Physique-Chimie</li>
-        <li>Science de l'ingénieur</li>
+        <li>Sciences de l'ingénieur</li>
       </ul>
     ),
     technologies: [],
@@ -72,8 +72,8 @@ const dataActivities = [
     date2: "",
     content: (
       <p>
-        Formation consistant a être en capacité de prendre en charge un groupe
-        d’enfant âgé de 7 a 8 ans et d'animer une séance d’entraînement au sein
+        Formation consistant à être en capacité de prendre en charge un groupe
+        d’enfants âgés de 7 à 8 ans et d'animer une séance d’entraînement au sein
         d'une école de foot
       </p>
     ),
@@ -119,11 +119,30 @@ const dataActivities = [
     place: "",
   },
   {
+    identity: "Abylsen",
+    period: 4,
+    name: (
+      <h4>
+        Chargé de projets de digitalisation <span>(CDI)</span>
+      </h4>
+    ),
+    date1: "",
+    date2: "Depuis le 28 Septembre 2026",
+    content: (
+      <p>
+        Consultant Abylsen chez Collins Aerospace, en logistique. Je poursuis en
+        CDI le poste que j'occupais en alternance.
+      </p>
+    ),
+    technologies: [],
+    place: "Colomiers",
+  },
+  {
     identity: "Collins_Aerospace",
     period: 3,
     name: <h4>Alternance Collins Aerospace</h4>,
     date1: "",
-    date2: "2025-2026",
+    date2: "Septembre 2025 - 25 Septembre 2026",
     content: (
       <p>
         Chargé de projets de digitalisation, mon but est de développer des
@@ -176,7 +195,7 @@ const dataActivities = [
         réalisé une interface utilisateur pour consulter la base de données. Le
         site internet représente une base de données où chaque attaque était
         associée à un identifiant, un nom, une description et d'autres
-        information. <br />
+        informations. <br />
         <br />
         Ma mission consistait à extraire et structurer ces données afin de créer
         un tableau résumant les informations clés de chaque attaque. Cette tâche
@@ -195,7 +214,7 @@ const dataActivities = [
     date2: "06 Mai - 28 Juin 2024",
     content: (
       <p>
-        Ma mission s'est déroulé au Canada dans le domaine du développement web,
+        Ma mission s'est déroulée au Canada dans le domaine du développement web,
         puisque ma mission consistait à réaliser un site internet codé de A à Z
         pour une jeune entreprise québécoise{" "}
         <a href="https://vialleconstruction.ca" target="_blank">
@@ -204,14 +223,14 @@ const dataActivities = [
         . <br />
         <br />
         Ce stage a débuté avec la conception du "squelette" du site internet
-        jusqu'a sa mise en ligne officielle et j'ai pu énormément développer mes
-        compétences en HTML, CCS, Javascript et PHP. Par la suite j'ai recodé le
+        jusqu'à sa mise en ligne officielle et j'ai pu énormément développer mes
+        compétences en HTML, CSS, JavaScript et PHP. Par la suite j'ai recodé le
         site internet avec le framework React afin d’optimiser la fluidité,
         réduire la quantité de code et améliorer l’expérience utilisateur.
       </p>
     ),
     technologies: ["HTML", "CSS", "JavaScript", "PHP", "React"],
-    place: "Canada - Saint-Adèle - Vialle Construction",
+    place: "Canada - Sainte-Adèle - Vialle Construction",
   },
   {
     identity: "Web_scraping",
@@ -242,7 +261,7 @@ const dataActivities = [
     content: (
       <p>
         Bénévole auprès du festival de Mézilhac pour l'organisation du
-        stationnement des voitures et installation de la place principal
+        stationnement des voitures et installation de la place principale
       </p>
     ),
     technologies: [],

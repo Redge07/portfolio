@@ -10,10 +10,10 @@ const Search = ({ setActiveSearch }) => {
     ["JavaScript", "Bubble"],
     ["SASS", "Movie"],
     ["React", "Crypto"],
-    ["PHP", "User"],
+    ["PHP", "VC"],
     ["Python", "IRIT"],
     ["Redux", "Crypto"],
-    ["SQL", "User"],
+    ["SQL", "Petanque"],
     ["Power BI", "BI"],
     ["Beautiful Soup", "IRIT_Ex"],
     ["Excel", "VBA"],
@@ -26,6 +26,8 @@ const Search = ({ setActiveSearch }) => {
     ["Node.js", "Petanque"],
     ["Tailwind", "Petanque"],
     ["ReactNative", "Pokemon"],
+    ["SQL Server", "Pipeline"],
+    ["SSIS", "Pipeline"],
   ];
   const countSearch = technologies.filter((technologie) =>
     technologie[0].toLowerCase().includes(search.toLowerCase()),

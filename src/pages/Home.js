@@ -104,11 +104,7 @@ const Home = ({ activeSearch }) => {
           </p> */}
           <p>
             <span>C</span>hargé de projets de digitalisation - <span>C</span>
-            ollins Aérospace - <span>A</span>lternance - <span>2025/2026</span>{" "}
-            - <span>M</span>aster <span>I</span>ngénierie et <span>S</span>
-            cience des données orientées <span>M</span>étiers - <span>A</span>
-            ppliquées à la <span>G</span>
-            estion de production
+            onsultant Abylsen chez <span>C</span>ollins <span>A</span>erospace
           </p>
         </div>
         <div className="links">

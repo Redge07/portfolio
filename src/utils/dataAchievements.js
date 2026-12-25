@@ -1,5 +1,43 @@
 const dataAchievements = [
   {
+    link_id: "Caisses",
+    colorBottom: "rgb(0, 204, 255)",
+    colorTop: "rgb(0, 60, 130)",
+    colorBox: "rgb(0, 157, 255)",
+    summary:
+      "Application web pour suivre les caisses, les pièces et les tags RFID chez Collins Aerospace.",
+    // Pas de capture ni de lien : projet interne à l'entreprise
+    schema: [
+      "Tags RFID et QR codes",
+      "Application React",
+      "Carte et inventaire",
+    ],
+    title: "Application de suivi des caisses",
+    probleme: "Avoir un inventaire clair du parc de caisses.",
+    travail:
+      "J'ai développé une application React qui suit les caisses, les pièces et les tags RFID, avec une carte et des QR codes. J'ai aussi préparé les supports de formation des opérateurs.",
+    resultat:
+      "L'application regroupe l'inventaire du parc au même endroit. Elle n'est pas encore déployée dans l'entreprise.",
+    technologies: ["React"],
+  },
+  {
+    link_id: "Pipeline",
+    colorBottom: "rgb(255, 214, 102)",
+    colorTop: "rgb(150, 90, 0)",
+    colorBox: "rgb(255, 200, 60)",
+    summary:
+      "Pipeline qui centralise les données dans une base SQL Server chez Collins Aerospace, jusqu'aux rapports Power BI.",
+    schema: ["Sources de données", "Python et SSIS", "SQL Server", "Power BI"],
+    title: "Pipeline de données",
+    probleme:
+      "Centraliser les données au même endroit et avoir notre propre base de données.",
+    travail:
+      "J'ai travaillé sur toute la chaîne : Python et SSIS pour alimenter la base, SQL Server pour stocker les données et Power BI pour les consulter.",
+    resultat:
+      "Une base de données à nous, qui regroupe les données au même endroit.",
+    technologies: ["Python", "SSIS", "SQL Server", "Power BI"],
+  },
+  {
     link_id: "Petanque",
     link: "https://petanque-play-pro.base44.app/demo",
     colorBottom: "rgb(39, 245, 207)",

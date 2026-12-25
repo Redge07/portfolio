@@ -42,7 +42,7 @@ const Footer = () => {
           </button>
         </div>
       </div>
-      <p>© 2025 Régis Mathon</p>
+      <p>© {new Date().getFullYear()} Régis Mathon</p>
     </footer>
   );
 };
